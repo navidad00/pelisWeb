@@ -1,0 +1,23 @@
+Guarda aquí los carteles con el nombre del id de cada película y extensión .jpg
+
+rf1.jpg        Regreso al futuro
+rf2.jpg        Regreso al futuro II
+rf3.jpg        Regreso al futuro III
+club.jpg       El club de la lucha
+michael.jpg    Michael
+sinners.jpg    Los pecadores
+oppen.jpg      Oppenheimer
+diablo.jpg     El diablo a todas horas
+endgame.jpg    Vengadores: Endgame
+lalaland.jpg   La La Land
+lobo.jpg       El lobo de Wall Street
+gatsby.jpg     El gran Gatsby
+pulp.jpg       Pulp Fiction
+bastardos.jpg  Malditos bastardos
+django.jpg     Django desencadenado
+departed.jpg   Infiltrados (The Departed)
+seven.jpg      Seven
+jurassic.jpg   Parque Jurásico
+pesadilla.jpg  Pesadilla antes de Navidad
+
+Tamaño recomendado: vertical, unos 500 x 750 píxeles.

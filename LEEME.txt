@@ -1,0 +1,45 @@
+BUTACA · web de cine (prototipo)
+================================
+
+QUÉ HAY EN LA CARPETA
+  index.html          La página (estructura)
+  css/estilos.css     El diseño (colores, tamaños, espacios)
+  js/config.js        Ajustes: nombre de la web, clave de TMDB, fecha de inicio
+  js/peliculas.js     LA LISTA DE PELÍCULAS (aquí añades, quitas o cambias)
+  js/app.js           La lógica: juego, duelo, votos (no hace falta tocarlo)
+  img/carteles/       Aquí van los carteles en .jpg
+
+CÓMO VERLA
+  Haz doble clic en index.html y se abre en el navegador. No hace falta instalar nada.
+
+CÓMO FUNCIONA CADA DÍA
+  La película del juego y el duelo cambian solos cada día según la fecha.
+  Van rotando entre las películas de js/peliculas.js y, cuando se acaban, vuelven a empezar.
+  El juego solo usa las películas de la lista: si añades una, entra sola en el juego,
+  en el duelo y en la cartelera.
+
+CÓMO AÑADIR UNA PELÍCULA
+  1. Abre js/peliculas.js con un editor de texto (Bloc de notas o, mejor, VS Code).
+  2. Copia un bloque completo { ... }, pégalo al final y cambia los datos.
+  3. El "id" tiene que ser único, sin espacios ni tildes.
+  4. Tiene que tener exactamente 7 pistas, de la más difícil a la más fácil.
+  5. Guarda y recarga la página.
+
+CARTELES (dos opciones)
+  A) A mano: guarda cada cartel como img/carteles/<id>.jpg
+     Por ejemplo: img/carteles/pulp.jpg, img/carteles/rf1.jpg ...
+  B) Automático: crea una cuenta gratis en themoviedb.org, pide una clave de API
+     (Ajustes > API) y pégala en js/config.js, en TMDB_API_KEY.
+     Si usas TMDB tienes que citarlo (la web ya pone "Carteles: TMDB" al usarlo).
+  Si una película no tiene cartel, se muestra uno provisional con su título.
+
+TRÁILER O TUS VÍDEOS
+  En cada película hay un campo trailer:"". Si pegas ahí un enlace de YouTube
+  (por ejemplo, el vídeo resumen de tu canal), el botón llevará a ese vídeo.
+  Si está vacío, el botón busca el tráiler en YouTube.
+
+VOTOS (IMPORTANTE)
+  Abierta desde esta carpeta, los votos se guardan solo en el navegador de cada persona.
+  Para que todo el mundo vea los votos de los demás hace falta una base de datos,
+  por ejemplo Supabase o Firebase (las dos empiezan gratis), y subir la web a un
+  hosting con tu dominio (Netlify, Vercel o GitHub Pages son gratis para empezar).
