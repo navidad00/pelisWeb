@@ -13,7 +13,8 @@
 
 <header class="top"><div class="wrap">
   <a class="logo" href="#juego"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="9" width="24" height="15" rx="4" fill="#ffcf5a"/><rect x="2" y="15" width="5" height="12" rx="2" fill="#ffcf5a"/><rect x="25" y="15" width="5" height="12" rx="2" fill="#ffcf5a"/><rect x="6" y="20" width="20" height="5" rx="2" fill="#a10f26"/></svg><span class="site-name">Butaca</span></a>
-  <nav class="nav"><a href="#juego">Peli del día</a><a href="#duelo">Duelo</a><a href="#peliculas">Cartelera</a></nav>
+  <nav class="nav"><a href="#juego">Peli del día</a><a href="#duelo">Duelo</a><a href="#peliculas">Cartelera</a><a href="mis-peliculas.html">Mis películas</a></nav>
+  <div class="cuenta" id="cuenta"></div>
 </div></header>
 
 <section class="band sala" id="juego">
@@ -53,7 +54,7 @@
 
 <section class="band" id="peliculas"><div class="wrap">
   <h2>Cartelera</h2>
-  <p class="lead">Abre una ficha, dale de una a cinco estrellas y mira la media de la comunidad.</p>
+  <p class="lead">Abre una ficha, mira la media de la comunidad y, con tu cuenta, dale de una a cinco estrellas.</p>
   <div class="tools">
     <input id="q" type="search" placeholder="Buscar por título, director o actor" aria-label="Buscar película">
     <select id="sort" aria-label="Ordenar"><option value="top">Mejor valoradas</option><option value="new">Más recientes</option><option value="old">Más antiguas</option><option value="az">De la A a la Z</option></select>
@@ -72,6 +73,8 @@
 
 <script src="js/config.js"></script>
 <script src="js/peliculas.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/auth.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
